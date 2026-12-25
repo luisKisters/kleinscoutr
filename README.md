@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="kleinscoutr icon"></p>
+
 # kleinscoutr
 Find the one good deal in thousands of classified ads.
 
